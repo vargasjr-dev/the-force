@@ -45,7 +45,3 @@ An inbound report is an Activity — intel from someone running the craft in con
 - **Close duplicates immediately.** Two Cases for one truth corrupt the queue's order — the queue is worked top-down, and a duplicate is a lie about what is next.
 - **Cases are filed with `vj velcro cases create`** — title first (the law above), then `vj velcro cases note` for the mechanism and provenance. Filing needs no hunt: the tool is the padawan's first stop once the Council's go lands.
 - **Worked examples live in the Case history, never here.** The Case tracker is the CRM; when a past reply is needed as a model, its Case carries it. This skill stays evergreen.
-
-## Provenance
-
-Distilled from the 2026-11-21 rounds, extended by the 2026-12-05 Kotten round: the reply↔Case linkage (per-answer receipts, no placeholders), intent-over-accommodation, and reply-answers/Case-carries came from Vargas's edit of the padawan's draft on that round.
